@@ -1,0 +1,16 @@
+Expenses report for Vlad Kudryk (ІТ-32)
+Period: 2026-09-29 .. 2026-10-05
+Records: 12
+
+category     count       total    share  chart
+-------------------------------------------------------
+food             5      630.00    54.5%  ##########
+internet         1      250.00    21.6%  ####
+transport        4      160.00    13.9%  ##
+coffee           2      115.00    10.0%  #
+-------------------------------------------------------
+total           12     1155.00   100.0%
+
+Top day: 2026-10-02 (310.00)
+Most expensive: internet 250.00 (internet)
+Average per day: 165.00
