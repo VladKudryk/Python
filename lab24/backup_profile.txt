@@ -1,0 +1,5 @@
+name: Vlad
+surname: Kudryk
+group: ІТ-32
+year: 2009
+language: Python
